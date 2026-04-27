@@ -157,7 +157,6 @@ I'm a passionate **Backend & Android Developer** who loves building clean, funct
 
 <div align="center">
 
-![Utkarsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=UtkarshSahu9906&show_icons=true&theme=radical&hide_border=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UtkarshSahu9906&layout=compact&theme=radical&hide_border=true)
 
 </div>
