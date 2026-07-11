@@ -314,6 +314,7 @@ I'm a passionate **Backend & Android Developer** who loves building clean, funct
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarshsahu9906/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://utkarsh-sahu-portfolio.netlify.app/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:utkarshsahu9906@gmail.com)
 
 </div>
